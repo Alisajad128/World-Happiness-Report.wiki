@@ -118,3 +118,9 @@ which have the high freedom to make life choice and some else interesting facts.
 - We create model for prediction with Logistic Regression, In this model the user
 will enter all the attributes that require in World-Happiness-Report expect of
 Country name and the model will the Country name.
+
+
+
+## Authors
+
+Rohullah-Esmatullah  &  Ali Sajad Mohammadi
