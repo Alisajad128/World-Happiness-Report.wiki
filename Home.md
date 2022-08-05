@@ -25,6 +25,7 @@ our analysis.
 update of the World Development Indicators (WDI). The GDP figures for Taiwan,
 Syria, Palestine, Venezuela, Djibouti and Ymen are from the Penn World Table
 9.1
+
 GDP per capita in 2020 are not yet available as of December 2020. We
 extend the GDP-per-capita time series from 2019 to 2020 using
 countryspecific forecasts of real GDP growth in 2020 first from the OECD
@@ -32,3 +33,50 @@ Economic Outlook No 108 (December 2020) and then, if missing, forecasts
 from World Bank’s Global Economic Prospects (Last Updated: 06/08/2020).
 The GDP growth forecasts are adjusted for population growth with the
 subtraction of 2018-19 population growth as the projected 2019-20 growth.
+
+-Healthy Life Expectancy (HLE). Healthy life expectancies at birth are based on the
+data extracted from the World Health Organization’s (WHO) Global Health
+Observatory data repository (Last updated: 2020-09-28). The data at the source
+are available for the years 2000, 2005, 2010, 2015 and 2016. To match this
+report’s sample period (2005-2020), interpolation and extrapolation are used.
+
+-Social support (or having someone to count on in times of trouble) is the national
+average of the binary responses (either 0 or 1) to the GWP question “If you were in
+trouble, do you have relatives or friends you can count on to help you whenever you
+need them, or not?”
+
+-Freedom to make life choices is the national average of responses to the GWP question
+“Are you satisfied or dissatisfied with your freedom to choose what you do with your
+life?”
+
+-Generosity is the residual of regressing national average of response to the GWP
+question “Have you donated money to a charity in the past month?” on GDP per
+capita.
+
+-Corruption Perception: The measure is the national average of the survey
+responses to two questions in the GWP: “Is corruption widespread throughout
+the government or not” and “Is corruption widespread within businesses or
+not?” The overall perception is just the average of the two 0-or-1 responses. In
+case the perception of government corruption is missing, we use the perception
+of business corruption as the overall perception. The corruption perception at
+the national level is just the average response of the overall perception at the
+individual level.
+
+-Positive affect is defined as the average of three positive affect measures in
+GWP: happiness, laugh and enjoyment in the Gallup World Poll waves 3-7. These
+measures are the responses to the following three questions, respectively: “Did
+you experience the following feelings during A LOT OF THE DAY yesterday? How
+about Happiness?”, “Did you smile or laugh a lot yesterday?”, and “Did you
+experience the following feelings during A LOT OF THE DAY yesterday? How
+about Enjoyment?” Waves 3-7 cover years 2008 to 2012 and a small number of
+countries in 2013. For waves 1-2 and those from wave 8 on, positive affect is
+defined as the average of laugh and enjoyment only, due to the limited
+availability of happiness.
+
+-Negative affect is defined as the average of three negative affect measures in
+GWP. They are worry, sadness and anger, respectively the responses to “Did you
+experience the following feelings during A LOT OF THE DAY yesterday? How
+about Worry?”, “Did you experience the following feelings during A LOT OF THE
+DAY yesterday? How about Sadness?”, and “Did you experience the following
+feelings during A LOT OF THE DAY yesterday? How about Anger?”
+
