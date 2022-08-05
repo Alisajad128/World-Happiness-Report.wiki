@@ -80,3 +80,14 @@ about Worry?”, “Did you experience the following feelings during A LOT OF TH
 DAY yesterday? How about Sadness?”, and “Did you experience the following
 feelings during A LOT OF THE DAY yesterday? How about Anger?”
 
+
+## Structure of World-Happiness-Report Project
+
+
+- At first in this project we checked the missing values and handle the it with drop
+them.
+1- We don’t have missing value in columns of Country name, year and Life
+ladder.
+2- We have the most missing values (110) in column of Perception of
+corruption.
+3- We have the less missing values (13) in column of Social support
