@@ -1,2 +1,2 @@
-hn.Dataset
+hn.,n=1 Dataset
 "Dataset":https://github.com/Alisajad128/World-Happiness-Report/wiki/Home/
