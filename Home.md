@@ -86,8 +86,35 @@ feelings during A LOT OF THE DAY yesterday? How about Anger?”
 
 - At first in this project we checked the missing values and handle the it with drop
 them.
+
+
 1- We don’t have missing value in columns of Country name, year and Life
 ladder.
+
+
 2- We have the most missing values (110) in column of Perception of
 corruption.
+
+
 3- We have the less missing values (13) in column of Social support
+
+
+- We create a model that you can select a specific year between 2005 up to 2019
+and the model will print all summary of statistics for that year, it will print the
+minimum, average and the maximum of every attributes (Life Ladder, Log GPD
+capita, …) for that year.
+
+- We create a model that you can select a specific country between and the model
+will print all summary of statistics for that year, it will print the minimum,
+average and the maximum of every attributes (Life Ladder, Log GPD capita, …)
+for that year.
+
+
+- We checked some interesting facts about this report like we checked the
+countries which have the high Generosity, countries which have the Low Healthy
+life expectancy at birth, countries which have the high Social support, countries
+which have the high freedom to make life choice and some else interesting facts.
+
+- We create model for prediction with Logistic Regression, In this model the user
+will enter all the attributes that require in World-Happiness-Report expect of
+Country name and the model will the Country name.
