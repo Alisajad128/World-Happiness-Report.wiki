@@ -1,2 +1,0 @@
-* welcome to the World-Happiness-Report wiki!
-* This is a university project on data science.
