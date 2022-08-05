@@ -19,3 +19,16 @@ and the bottom of the ladder represents the worst possible life for you. On
 which step of the ladder would you say you personally feel you stand at this
 time?” This measure is also referred to as Central life ladder, or just life ladder in
 our analysis.
+
+-The statistics of GDP per capita (variable name gdp) in purchasing power parity
+(PPP) at constant 2017 international dollar prices are from the October 14, 2020
+update of the World Development Indicators (WDI). The GDP figures for Taiwan,
+Syria, Palestine, Venezuela, Djibouti and Ymen are from the Penn World Table
+9.1
+GDP per capita in 2020 are not yet available as of December 2020. We
+extend the GDP-per-capita time series from 2019 to 2020 using
+countryspecific forecasts of real GDP growth in 2020 first from the OECD
+Economic Outlook No 108 (December 2020) and then, if missing, forecasts
+from World Bank’s Global Economic Prospects (Last Updated: 06/08/2020).
+The GDP growth forecasts are adjusted for population growth with the
+subtraction of 2018-19 population growth as the projected 2019-20 growth.
